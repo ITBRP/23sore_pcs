@@ -1,0 +1,3 @@
+- templating
+    - @extends
+    - @yield, @section
