@@ -37,12 +37,13 @@
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        @foreach ($data as $item)
+                                        @foreach ($dt as $item)
                                             <tr>
                                                 <td>{{ $loop->iteration }}</td>
+                                                {{-- <td>{{ $item->nim }}</td> --}}
                                                 <td>{{ $item['nim'] }}</td>
                                                 <td>{{ $item['nama'] }}</td>
-                                                <td>Aksi</td>
+                                                <td>aksi</td>
                                             </tr>
                                         @endforeach
                                     </tbody>
