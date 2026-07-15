@@ -7,6 +7,6 @@ Route::get('/', function () {
     return env('APP_NAME');
 });
 
-Route::get('/form', [MhsController::class, 'form']);
-Route::post('/form-proses', [MhsController::class, 'prosesForm'])->name('proses.form');
-Route::get('/data', [MhsController::class, 'data']);
+Route::get('/form', [MhsController::class, 'form'])->name('mhs.form');
+Route::post('/proses-form', [MhsController::class, 'prosesForm'])->name('proses.form');
+Route::get('/data', [MhsController::class, 'data'])->name('mhs.data');

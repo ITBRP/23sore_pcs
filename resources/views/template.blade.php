@@ -196,7 +196,7 @@ scratch. This page gets rid of all links and provides the needed markup only.
                with font-awesome or any other icon font library -->
 
           <li class="nav-item">
-            <a href="https://belajar6sore.test/form" class="nav-link">
+            <a href="{{ route('mhs.form') }}" class="nav-link">
               <i class="nav-icon fas fa-th"></i>
               <p>
                 Form Mahasiswa
@@ -204,7 +204,7 @@ scratch. This page gets rid of all links and provides the needed markup only.
             </a>
           </li>
           <li class="nav-item">
-            <a href="https://belajar6sore.test/data" class="nav-link">
+            <a href="{{ route('mhs.data') }}" class="nav-link">
               <i class="nav-icon fas fa-th"></i>
               <p>
                 Data Mahasiswa

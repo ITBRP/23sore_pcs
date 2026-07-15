@@ -17,6 +17,7 @@ class MhsController extends Controller
     }
     public function data()
     {
-        return view('data');
+        $data = Mhs::all()->toArray();
+        return view('data', compact('data'));
     }
 }
