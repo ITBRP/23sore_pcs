@@ -43,7 +43,15 @@
                                                 {{-- <td>{{ $item->nim }}</td> --}}
                                                 <td>{{ $item['nim'] }}</td>
                                                 <td>{{ $item['nama'] }}</td>
-                                                <td>aksi</td>
+                                                <td>
+                                                    <a href="{{ route('mhs.edit', $item['id']) }}">Edit</a>
+                                                    <form action="{{ route('mhs.delete', $item['id']) }}" method="POST"
+                                                        onsubmit="return confirm('Yakin ingin menghapus data ini?')">
+                                                        @csrf
+                                                        @method('DELETE')
+                                                        <button type="submit">Hapus</button>
+                                                    </form>
+                                                </td>
                                             </tr>
                                         @endforeach
                                     </tbody>
